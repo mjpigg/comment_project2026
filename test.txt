@@ -1,0 +1,8 @@
+<<<<<<< HEAD
+# comment_project2026
+A project for Python 3 that generates custom student comments
+=======
+### This is a test file for a new git repo
+
+will mimi comment project
+>>>>>>> c2ff1f5 (This is the initial commit!  Woot!)
